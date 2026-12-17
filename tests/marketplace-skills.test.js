@@ -34,6 +34,12 @@ const expectedSkills = [
     source: 'https://github.com/2389-research/agent-ergo.git',
     version: '1.0.0',
   },
+  {
+    name: 'agent-md-audit',
+    category: 'testing',
+    source: 'https://github.com/2389-research/agent-md-audit.git',
+    version: '1.0.0',
+  },
 ];
 
 for (const expected of expectedSkills) {

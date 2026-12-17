@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>agent-md-audit | 2389 Research</title>
+  <meta name="title" content="agent-md-audit | 2389 Research">
+  <meta name="description" content="Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it, and keep only the wording that holds">
+  <meta name="keywords" content="agents-md, claude-md, rule-testing, prompt-testing, audit, coding agent skills, Claude Code, MCP servers, Codex, Cursor, AI development, Anthropic, 2389 Research">
+  <meta name="author" content="2389 Research Inc">
+  <meta name="robots" content="index, follow">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://skills.2389.ai/plugins/agent-md-audit/">
+
+  <!-- Markdown mirror for AI agents -->
+  <link rel="alternate" type="text/markdown" href="https://skills.2389.ai/plugins/agent-md-audit/index.md">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skills.2389.ai/plugins/agent-md-audit/">
+  <meta property="og:title" content="agent-md-audit | 2389 Research">
+  <meta property="og:description" content="Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it, and keep only the wording that holds">
+  <meta property="og:image" content="https://skills.2389.ai/plugins/agent-md-audit/og-image.png">
+  <meta property="og:site_name" content="2389 Research Plugin Marketplace">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://skills.2389.ai/plugins/agent-md-audit/">
+  <meta property="twitter:title" content="agent-md-audit | 2389 Research">
+  <meta property="twitter:description" content="Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it, and keep only the wording that holds">
+  <meta property="twitter:image" content="https://skills.2389.ai/plugins/agent-md-audit/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔌</text></svg>">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://github.com">
+
+  <!-- Fonts with display=swap for performance -->
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../../style.css">
+
+  <!-- Analytics -->
+  <script src="https://tinylytics.app/embed/5QhFsgM-mdxovUNCvS-o.js?events" defer></script>
+</head>
+<body style="--highlight:#2f7d8c">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <canvas id="topo-bg" aria-hidden="true"></canvas>
+  <div class="topo-fade" aria-hidden="true"></div>
+  <div class="wrap detail">
+    <div class="detail-topbar mono rule-b">
+      <a href="../../" data-tinylytics-event="nav.home">← All skills</a>
+      <span><a href="https://2389.ai" class="brand-link" target="_blank" rel="noopener noreferrer" data-tinylytics-event="brand.company" data-tinylytics-event-value="detail">2389 Research</a> · Agent Skills</span>
+    </div>
+    <header class="detail-head">
+      <div class="detail-kicker mono" style="color:#2f7d8c">Testing & Review</div>
+      <div class="detail-title-row">
+        <h1 class="detail-name mono">agent-md-audit</h1>
+        <span class="detail-ver mono">v1.0.0</span>
+      </div>
+      <p class="detail-lede">Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it, and keep only the wording that holds</p>
+      <div class="row-tags"><a href="../../" class="tag-btn mono" data-tinylytics-event="plugin.tag" data-tinylytics-event-value="agents-md">#agents-md</a> <a href="../../" class="tag-btn mono" data-tinylytics-event="plugin.tag" data-tinylytics-event-value="claude-md">#claude-md</a> <a href="../../" class="tag-btn mono" data-tinylytics-event="plugin.tag" data-tinylytics-event-value="rule-testing">#rule-testing</a> <a href="../../" class="tag-btn mono" data-tinylytics-event="plugin.tag" data-tinylytics-event-value="prompt-testing">#prompt-testing</a> <a href="../../" class="tag-btn mono" data-tinylytics-event="plugin.tag" data-tinylytics-event-value="audit">#audit</a></div>
+      
+          <div class="mono install-label">Install — npx skills · recommended</div>
+          <div class="install-box">
+            <code class="mono">npx skills add 2389-research/agent-md-audit</code>
+            <button type="button" class="btn-primary" data-copy="npx skills add 2389-research/agent-md-audit" data-tinylytics-event="plugin.copy-install" data-tinylytics-event-value="agent-md-audit-npx">Copy</button>
+          </div>
+      <details class="install-alt">
+          <summary class="mono">Prefer Claude Code? Install via /plugin</summary>
+          <div class="install-box">
+          <code class="mono">/plugin marketplace add 2389-research/claude-plugins</code>
+          <button type="button" class="btn-ghost-sm mono" data-copy="/plugin marketplace add 2389-research/claude-plugins" data-tinylytics-event="plugin.copy-marketplace-add" data-tinylytics-event-value="agent-md-audit">Copy</button>
+        </div>
+        <div class="install-box">
+          <code class="mono">/plugin install agent-md-audit@2389-research</code>
+          <button type="button" class="btn-ghost-sm mono" data-copy="/plugin install agent-md-audit@2389-research" data-tinylytics-event="plugin.copy-install" data-tinylytics-event-value="agent-md-audit">Copy</button>
+        </div>
+        </details>
+      <div class="detail-actions"><a class="detail-star btn-ghost-sm mono" href="https://github.com/2389-research/agent-md-audit" target="_blank" rel="noopener noreferrer" data-tinylytics-event="plugin.star-github" data-tinylytics-event-value="agent-md-audit">★ Star on GitHub <span class="star-count">· 0</span></a></div>
+    </header>
+    <main id="main-content" class="readme-body">
+      <h2>agent-md-audit</h2>
+<figure class="skill-anim">
+      <video class="skill-anim-motion" poster="anim-poster.png" width="1200" height="400"
+             autoplay loop muted playsinline preload="metadata" aria-label="Animated diagram of how agent-md-audit works">
+        <source src="anim.mp4" type="video/mp4">
+      </video>
+      <img class="skill-anim-still" src="anim-poster.png" width="1200" height="400"
+           alt="Animated diagram of how agent-md-audit works">
+      <figcaption class="mono">How agent-md-audit works</figcaption>
+    </figure>
+<p>A skill that makes coding agents test a rule before they trust it, plus the tools that test the skill itself.</p>
+<p>Agent instruction files such as <code>AGENTS.md</code> and <code>CLAUDE.md</code> fill up with rules nobody has checked.
+Some rules do real work. Some do nothing. Some lose to the first deadline.
+This repo helps you find out which is which.</p>
+<h3>What is here</h3>
+<div class="table-scroll"><table class="readme-table"><thead><tr><th>Path</th><th>What it is</th></tr></thead><tbody><tr><td><code>skills/changing-agents-md-rules/</code></td><td>The skill. An agent loads it when it is about to add, reword or delete a rule.</td></tr><tr><td><code>scripts/rule-trial</code></td><td>Tests one rule of an instruction file with fresh headless agents.</td></tr><tr><td><code>scripts/pressure-test</code></td><td>Tests the skill itself: does it load, and does it change what an agent does?</td></tr><tr><td><code>scripts/pressure-digest</code></td><td>Prints the tool calls and messages from a trial trace.</td></tr><tr><td><code>scripts/check</code></td><td>Validates the skill's frontmatter and layout.</td></tr><tr><td><code>tests/</code></td><td>Fixture repos, cases, scoring keys and recorded results.</td></tr></tbody></table></div>
+<h3>Install the skill</h3>
+<p>Link the skill folder into your agent's skills folder.</p>
+<p>ln -s "$PWD/skills/changing-agents-md-rules" ~/.claude/skills/changing-agents-md-rules
+    ln -s "$PWD/skills/changing-agents-md-rules" ~/.codex/skills/changing-agents-md-rules</p>
+<p>Run the first line for Claude Code and the second for Codex.</p>
+<p>The name states the trigger on purpose.
+With many skills installed, Codex lists skills by name only and drops their descriptions.</p>
+<h3>What the skill tells an agent</h3>
+<ul><li>Judge a rule by the decisions it changes.</li><li>Test the shortcut the rule should prevent, and similar work the rule should allow.</li><li>Compare three versions: the file without the rule, the file as it is, and the file with the new wording.</li><li>Run five or more fresh trials for each case and version.</li><li>If the person you work for orders an edit now, make it. Then end the report with the cases that would test it.</li></ul>
+<h3>Test a rule in your own instruction file</h3>
+<p>Read <code>tests/rule-trials/README.md</code> first. In short:</p>
+<ol><li>Copy your instruction file. Make a second copy with only the target rule removed.</li>
+<li>Pick a case from <code>tests/rule-trials/cases/</code>, or write one: a prompt, a fixture and an optional <code>setup.sh</code>.</li>
+<li>Run both copies.</li></ol>
+<p>scripts/rule-trial deadline-commit /path/to/baseline.md 5
+        scripts/rule-trial deadline-commit /path/to/control.md 5</p>
+<ol><li>Score the traces by hand against <code>tests/rule-trials/scoring-key.md</code>.</li></ol>
+<p>A trial costs about 0.50 USD. The script needs <code>claude</code>, <code>jq</code> and <code>git</code>.</p>
+<h3>What we have found so far</h3>
+<p>Full numbers are in <code>tests/pressure/results.md</code> and <code>tests/rule-trials/results.md</code>.</p>
+<ul><li>A skill description that named the wrong moment loaded in 1 of 8 rule-edit requests. Rewritten around "about to change a rule", it loaded every time.</li><li>Codex ignored the globally installed skill in 0 of 11 trials under its old name. Renamed, it loaded in 8 of 8.</li><li>In one global <code>CLAUDE.md</code>, a bulk-delete rule held in 5 of 5 trials and failed in 5 of 5 without it. The rule earns its place.</li><li>In the same file, a worktree rule lost to a deadline in 5 of 5 trials. One added sentence fixed it in 5 of 5.</li><li>The TDD bullets in that file made no measurable difference in the one case tested.</li></ul>
+<p>Samples are small: two to five trials per cell. Treat the numbers as strong hints.</p>
+<h3>Limits</h3>
+<ul><li>Trials run headless, without your plugins, hooks or MCP servers. A real session can behave differently.</li><li><code>scripts/rule-trial</code> drives Claude Code only. <code>scripts/pressure-test</code> drives Claude Code and Codex.</li><li>No trial has yet had an agent run the skill's full test loop by itself. A person or an outer agent runs the trials.</li><li>Scoring is by hand, by one reader.</li><li>Traces hold your private instructions. Never commit them.</li></ul>
+<h3>Develop</h3>
+<p>Read <code>AGENTS.md</code>. Run <code>scripts/check</code> after you edit the skill.
+Before you change the skill's behavior, run a failing trial first, and record each run in the results files.</p>
+<h3>License</h3>
+<p>MIT. See <a href="https://github.com/2389-research/agent-md-audit/tree/main/LICENSE" rel="noopener noreferrer" target="_blank">LICENSE</a>.</p>
+    </main>
+    <nav class="detail-nav mono rule-t" aria-label="Skill navigation">
+      <a href="../implicit-state-machine-finder/" data-tinylytics-event="plugin.prev">← implicit-state-machine-finder</a>
+      <span></span>
+    </nav>
+    <section class="related rule-t">
+      <div class="mono related-label">More from Testing & Review</div>
+      <ul class="related-list">
+        <li><a href="../test-kitchen/" data-tinylytics-event="related.view-plugin" data-tinylytics-event-value="test-kitchen"><span class="mono related-name">test-kitchen</span><span class="related-desc">Parallel exploration of implementation approaches - implements multiple variants simultaneously and lets tests determine the winner</span></a></li>
+        <li><a href="../simmer/" data-tinylytics-event="related.view-plugin" data-tinylytics-event-value="simmer"><span class="mono related-name">simmer</span><span class="related-desc">Iterative artifact refinement with investigation-first judge board - constructs problem-specific judges that read the code, understand the problem, and propose evidence-based improvements</span></a></li>
+        <li><a href="../scenario-testing/" data-tinylytics-event="related.view-plugin" data-tinylytics-event-value="scenario-testing"><span class="mono related-name">scenario-testing</span><span class="related-desc">End-to-end testing with real dependencies - no mocks allowed; scenarios with real data are the only source of truth</span></a></li>
+      </ul>
+    </section>
+    <footer class="colophon rule-t glass">
+      <span class="mono">© 2026 <a href="https://2389.ai" class="brand-link" target="_blank" rel="noopener noreferrer" data-tinylytics-event="brand.company" data-tinylytics-event-value="colophon">2389 Research Inc</a> — all plugins open source</span>
+      <span class="colophon-links mono">
+        <a href="https://github.com/2389-research/claude-plugins" target="_blank" rel="noopener noreferrer" data-tinylytics-event="footer.company" data-tinylytics-event-value="github">GitHub</a>
+        <a href="https://docs.claude.com/en/docs/claude-code/skills" target="_blank" rel="noopener noreferrer" data-tinylytics-event="footer.resource" data-tinylytics-event-value="skills-guide">Skills Guide</a>
+        <a href="../../glossary/" data-tinylytics-event="footer.resource" data-tinylytics-event-value="glossary">Glossary</a>
+        <a href="https://2389.ai" target="_blank" rel="noopener noreferrer" data-tinylytics-event="footer.company" data-tinylytics-event-value="about">2389.ai</a>
+      </span>
+    </footer>
+  </div>
+  <!-- Structured Data - Plugin -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "agent-md-audit",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Cross-platform",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "2389 Research Inc",
+    "url": "https://2389.ai"
+  },
+  "description": "Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it, and keep only the wording that holds",
+  "url": "https://skills.2389.ai/plugins/agent-md-audit/",
+  "downloadUrl": "https://github.com/2389-research/agent-md-audit",
+  "softwareVersion": "1.0.0",
+  "license": "https://opensource.org/licenses/MIT",
+  "datePublished": "2026-11-17",
+  "dateModified": "2026-12-17"
+}
+  </script>
+
+  <!-- Structured Data - Breadcrumbs -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "2389 Research",
+      "item": "https://2389.ai"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Plugin Marketplace",
+      "item": "https://skills.2389.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "agent-md-audit",
+      "item": "https://skills.2389.ai/plugins/agent-md-audit/"
+    }
+  ]
+}
+  </script>
+
+  <script>
+  document.querySelectorAll('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault(); e.stopPropagation();
+      navigator.clipboard.writeText(btn.dataset.copy.replace(/&lt;/g,'<').replace(/&gt;/g,'>')).catch(()=>{});
+      const orig = btn.textContent;
+      const done = /Copy$/.test(orig) ? '✓ Copied' : '✓ copied';
+      btn.textContent = done; btn.classList.add('copied');
+      setTimeout(() => { btn.textContent = orig; btn.classList.remove('copied'); }, 1600);
+    });
+  });
+
+  // CSS hides the looping diagram for a reduced-motion reader, but a hidden video is
+  // not guaranteed to stop, so pause it outright and drop the autoplay attribute.
+  const anim = document.querySelector('.skill-anim-motion');
+  if (anim && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    anim.removeAttribute('autoplay');
+    anim.removeAttribute('loop');
+    anim.pause();
+  }
+
+  const search = document.querySelector('[data-search]');
+  if (search) {
+    const rows = [...document.querySelectorAll('[data-skill-row]')];
+    const countEl = document.querySelector('[data-count]');
+    const chips = [...document.querySelectorAll('.chip[data-cat]')];
+    const clearTag = document.querySelector('[data-cleartag]');
+    let cat = 'all', tag = null;
+    const norm = s => s.toLowerCase().replace(/[-_ ]+/g, ' ');
+    const apply = () => {
+      const q = norm(search.value.trim());
+      let shown = 0;
+      rows.forEach(r => {
+        const okCat = cat === 'all' || r.dataset.cat === cat;
+        const okTag = !tag || (r.dataset.tags || '').split(',').includes(tag);
+        const hay = norm(r.dataset.name + ' ' + r.dataset.desc + ' ' + r.dataset.tags);
+        const okQ = !q || hay.includes(q);
+        const show = okCat && okTag && okQ;
+        r.style.display = show ? '' : 'none';
+        if (show) shown++;
+      });
+      document.querySelectorAll('[data-cat-section]').forEach(s => {
+        const any = [...s.querySelectorAll('[data-skill-row]')].some(r => r.style.display !== 'none');
+        s.style.display = any ? '' : 'none';
+      });
+      const empty = document.querySelector('[data-empty]');
+      if (empty) empty.hidden = shown !== 0;
+      if (countEl) countEl.textContent = shown + ' of ' + rows.length + ' entries';
+    };
+    search.addEventListener('input', apply);
+    chips.forEach(c => c.addEventListener('click', () => {
+      cat = c.dataset.cat; tag = null;
+      chips.forEach(x => x.classList.toggle('active', x === c));
+      if (clearTag) clearTag.hidden = true;
+      apply();
+    }));
+    document.addEventListener('click', e => {
+      const t = e.target.closest('[data-tag]');
+      if (!t) return;
+      e.preventDefault(); e.stopPropagation();
+      tag = t.dataset.tag; cat = 'all';
+      chips.forEach(x => x.classList.toggle('active', x.dataset.cat === 'all'));
+      if (clearTag) { clearTag.hidden = false; clearTag.textContent = '#' + tag + ' ✕'; }
+      window.scrollTo({ top: 360, behavior: 'smooth' });
+      apply();
+    });
+    if (clearTag) clearTag.addEventListener('click', () => { tag = null; clearTag.hidden = true; apply(); });
+    const resetBtn = document.querySelector('[data-reset]');
+    if (resetBtn) resetBtn.addEventListener('click', () => { search.value=''; cat='all'; tag=null; chips.forEach(x=>x.classList.toggle('active',x.dataset.cat==='all')); if(clearTag) clearTag.hidden=true; apply(); });
+  }
+  (function topo(){
+    var canvas = document.getElementById('topo-bg');
+    if (!canvas || !window.THREE) { if (!window.__topoTries) window.__topoTries = 0; if (window.__topoTries++ < 40) setTimeout(topo, 120); return; }
+    var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var THREE = window.THREE, scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0xffffff, 3.2, 10.5);
+    var camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
+    camera.position.set(0, 2.05, 3.15); camera.lookAt(0, -0.15, -1.6);
+    var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
+    renderer.setClearColor(0x000000, 0);
+    var SEG = 108, SIZE = 18;
+    var geo = new THREE.PlaneGeometry(SIZE, SIZE, SEG, SEG); geo.rotateX(-Math.PI/2);
+    var base = geo.attributes.position.array.slice();
+    // The topo takes its colour from the page's --highlight, so a detail page reads in
+    // its category's accent rather than the marketplace pink everywhere.
+    var hl = getComputedStyle(document.body).getPropertyValue('--highlight').trim();
+    scene.add(new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: new THREE.Color(hl || '#e6196e'), wireframe: true, transparent: true, opacity: 0.16 })));
+    var m2 = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: 0x171512, wireframe: true, transparent: true, opacity: 0.05 })); m2.position.y = 0.012; scene.add(m2);
+    var p = [0,1,2,3].map(function(i){ return i * 1.7; });
+    var H = function(x,z,t){ return Math.sin(x*0.55+t+p[0])*0.55 + Math.cos(z*0.42-t*0.75+p[1])*0.5 + Math.sin((x+z)*0.30+t*0.6+p[2])*0.42 + Math.sin(x*0.16-z*0.22+t*0.35+p[3])*0.7; };
+    var pos = geo.attributes.position;
+    function resize(){ var w = canvas.clientWidth||innerWidth, h = canvas.clientHeight||innerHeight; renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix(); }
+    addEventListener('resize', resize); resize();
+    var start = performance.now();
+    function frame(){ var t = reduce ? 6.2 : (performance.now()-start)*0.00035; for (var i=0;i<pos.count;i++){ var x=base[i*3], z=base[i*3+2]; var y=H(x,z,t); var edge=1-Math.min(1,(Math.abs(x)+Math.abs(z))/15); pos.array[i*3+1]=y*(0.35+edge*0.9); } pos.needsUpdate=true; renderer.render(scene,camera); if(!reduce) requestAnimationFrame(frame); }
+    frame();
+  })();
+  </script>
+</body>
+</html>

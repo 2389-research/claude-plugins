@@ -45,3 +45,4 @@ Pages on this site, for AI agents and other tools that prefer markdown over XML.
 - [ci-auditor](https://skills.2389.ai/plugins/ci-auditor/) — Measure GitHub Actions queue, setup, and task time to show where CI time goes and rank the slowest jobs
 - [complex-simplify](https://skills.2389.ai/plugins/complex-simplify/) — Review recent changes for reuse, quality, and efficiency, apply focused cleanups, and run the project's checks
 - [implicit-state-machine-finder](https://skills.2389.ai/plugins/implicit-state-machine-finder/) — Find implicit state machines, rank impossible states by bug risk, and convert chosen lifecycles with behavior-pinning tests
+- [agent-md-audit](https://skills.2389.ai/plugins/agent-md-audit/) — Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it, and keep only the wording that holds

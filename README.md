@@ -3,7 +3,7 @@
 
 # 2389 Research Claude Code Plugin Marketplace
 
-36 plugins and MCP servers for Claude Code — parallel exploration, iterative refinement, binary reverse engineering, structured decision-making, and more.
+37 plugins and MCP servers for Claude Code — parallel exploration, iterative refinement, binary reverse engineering, structured decision-making, and more.
 
 Built by the team at [2389](https://2389.ai). These are the tools we use every day.
 
@@ -59,6 +59,7 @@ Or natively in Claude Code:
 | [complex-simplify](https://github.com/2389-research/complex-simplify) | Review recent changes for reuse, quality, and efficiency, then apply focused cleanups |
 | [implicit-state-machine-finder](https://github.com/2389-research/implicit-state-machine-finder) | Find implicit state machines and convert chosen lifecycles with behavior-pinning tests |
 | [ci-auditor](https://github.com/2389-research/ci-auditor) | Measure GitHub Actions queue, setup, and task time |
+| [agent-md-audit](https://github.com/2389-research/agent-md-audit) | Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it |
 | [simmer](https://github.com/2389-research/simmer) | Iterative artifact refinement with investigation-first judges |
 | [scenario-testing](https://github.com/2389-research/scenario-testing) | End-to-end testing with real dependencies, no mocks |
 | [fresh-eyes-review](https://github.com/2389-research/fresh-eyes-review) | Final sanity check before commits/PRs |

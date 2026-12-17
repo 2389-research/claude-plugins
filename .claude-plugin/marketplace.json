@@ -723,6 +723,18 @@
       "version": "1.0.0",
       "keywords": ["state-machines", "lifecycle", "state-bugs", "audit", "refactoring"],
       "strict": false
+    },
+    {
+      "name": "agent-md-audit",
+      "category": "testing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/2389-research/agent-md-audit.git"
+      },
+      "description": "Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it, and keep only the wording that holds",
+      "version": "1.0.0",
+      "keywords": ["agents-md", "claude-md", "rule-testing", "prompt-testing", "audit"],
+      "strict": false
     }
   ]
 }
