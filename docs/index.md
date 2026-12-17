@@ -43,6 +43,7 @@ Quality and verification
 - [bug-triage-score](https://skills.2389.ai/plugins/bug-triage-score/) — Score bugs by observed frequency and severity to decide which to fix now and which to file
 - [complex-simplify](https://skills.2389.ai/plugins/complex-simplify/) — Review recent changes for reuse, quality, and efficiency, apply focused cleanups, and run the project's checks
 - [implicit-state-machine-finder](https://skills.2389.ai/plugins/implicit-state-machine-finder/) — Find implicit state machines, rank impossible states by bug risk, and convert chosen lifecycles with behavior-pinning tests
+- [agent-md-audit](https://skills.2389.ai/plugins/agent-md-audit/) — Test a rule in AGENTS.md or CLAUDE.md with fresh agent trials before trusting it, and keep only the wording that holds
 
 ## Agents & Orchestration
 
