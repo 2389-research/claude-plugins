@@ -43,7 +43,14 @@ This repo helps you find out which is which.
 
 ## Install the skill
 
-Link the skill folder into your agent's skills folder.
+Install it from the [2389 marketplace](https://skills.2389.ai) with either command.
+
+    npx skills add 2389-research/agent-md-audit
+    /plugin install agent-md-audit@2389-research
+
+Run the second line inside Claude Code, after `/plugin marketplace add 2389-research/claude-plugins`.
+
+To work on the skill, link the skill folder from a clone into your agent's skills folder.
 
     ln -s "$PWD/skills/changing-agents-md-rules" ~/.claude/skills/changing-agents-md-rules
     ln -s "$PWD/skills/changing-agents-md-rules" ~/.codex/skills/changing-agents-md-rules

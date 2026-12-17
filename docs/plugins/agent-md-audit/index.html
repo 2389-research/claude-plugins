@@ -105,7 +105,11 @@ This repo helps you find out which is which.</p>
 <h3>What is here</h3>
 <div class="table-scroll"><table class="readme-table"><thead><tr><th>Path</th><th>What it is</th></tr></thead><tbody><tr><td><code>skills/changing-agents-md-rules/</code></td><td>The skill. An agent loads it when it is about to add, reword or delete a rule.</td></tr><tr><td><code>scripts/rule-trial</code></td><td>Tests one rule of an instruction file with fresh headless agents.</td></tr><tr><td><code>scripts/pressure-test</code></td><td>Tests the skill itself: does it load, and does it change what an agent does?</td></tr><tr><td><code>scripts/pressure-digest</code></td><td>Prints the tool calls and messages from a trial trace.</td></tr><tr><td><code>scripts/check</code></td><td>Validates the skill's frontmatter and layout.</td></tr><tr><td><code>tests/</code></td><td>Fixture repos, cases, scoring keys and recorded results.</td></tr></tbody></table></div>
 <h3>Install the skill</h3>
-<p>Link the skill folder into your agent's skills folder.</p>
+<p>Install it from the <a href="https://skills.2389.ai" rel="noopener noreferrer">2389 marketplace</a> with either command.</p>
+<p>npx skills add 2389-research/agent-md-audit
+    /plugin install agent-md-audit@2389-research</p>
+<p>Run the second line inside Claude Code, after <code>/plugin marketplace add 2389-research/claude-plugins</code>.</p>
+<p>To work on the skill, link the skill folder from a clone into your agent's skills folder.</p>
 <p>ln -s "$PWD/skills/changing-agents-md-rules" ~/.claude/skills/changing-agents-md-rules
     ln -s "$PWD/skills/changing-agents-md-rules" ~/.codex/skills/changing-agents-md-rules</p>
 <p>Run the first line for Claude Code and the second for Codex.</p>
@@ -179,7 +183,7 @@ Before you change the skill's behavior, run a failing trial first, and record ea
   "downloadUrl": "https://github.com/2389-research/agent-md-audit",
   "softwareVersion": "1.0.0",
   "license": "https://opensource.org/licenses/MIT",
-  "datePublished": "2026-11-17",
+  "datePublished": "2026-12-17",
   "dateModified": "2026-12-17"
 }
   </script>
